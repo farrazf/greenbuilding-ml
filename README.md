@@ -9,7 +9,15 @@
 
 Untuk energi harian, batas Stabil adalah ±10% dari konsumsi hari sebelumnya. Data energi berasal dari simulasi yang memakai profil daya INA219 pada jalur lampu. Hasil evaluasi simulasi belum mengukur akurasi lapangan. Lihat [metode dan hasil](tren_energi/README.md) serta [format data](kontrak.md).
 
-## Menjalankan eksperimen energi
+## Decision Tree karya Gian
+
+[Notebook dan data Decision Tree](decision_tree/README.md) mencakup regresi konsumsi, klasifikasi tren harian, dan klasifikasi lintasan pintu. Gunakan lingkungan Python terpisah karena versi scikit-learn berbeda dari eksperimen Random Forest.
+
+- [Replikasi energi 24 jam](decision_tree/energi/Replikasi_24_Jam.ipynb) menghasilkan MAE 3,60 Wh per hari dan akurasi tren 74,18% pada 182 hari simulasi utama.
+- [Eksperimen energi lengkap](decision_tree/energi/Energi.ipynb) membandingkan fitur dan parameter dengan validasi berurutan.
+- [Lintasan pintu](decision_tree/lintasan/kejadian.ipynb) mengevaluasi 54 lintasan dari 15 sesi terhadap label radar.
+
+## Menjalankan eksperimen energi Random Forest
 
 Gunakan Python 3.12 dalam lingkungan virtual. Jalankan perintah berikut dari direktori repositori.
 

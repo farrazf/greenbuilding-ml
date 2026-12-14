@@ -1,0 +1,11 @@
+energi/hasil/
+energi/hasil_energi_24jam/
+lintasan/model/
+
+!/energi/skor.csv
+!/lintasan/data/fitur_lintasan.csv
+!/energi/data/harian/latih_24jam.csv
+!/energi/data/harian/validasi_24jam.csv
+!/energi/data/harian/uji_awal_24jam.csv
+!/energi/data/harian/uji_pergeseran_awal_24jam.csv
+!/energi/data/harian/uji_tambahan_24jam.csv

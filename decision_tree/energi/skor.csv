@@ -1,0 +1,4 @@
+skenario,hari,mae_wh,benar,akurasi_persen,macro_f1
+Utama,182,3.598296,135,74.175824,0.734124
+Jadwal berubah,176,3.765099,117,66.477273,0.644846
+Tambahan,3520,3.522423,2537,72.073864,0.700171
